@@ -1,0 +1,32 @@
+# ─────────────────────────────────────────────
+# config.yaml: WES Variant Calling Pipeline
+# Sample: NA12878 (HG001)
+# ─────────────────────────────────────────────
+
+# Sample names
+samples:
+  - NA12878
+
+# Reference genome
+reference: /N/scratch/vyendlur/pancreatic_wes_variant_calling/data/reference/hg38.fa
+
+# Known variants for BQSR
+known_sites: /N/scratch/vyendlur/pancreatic_wes_variant_calling/data/reference/00-All.vcf.gz
+
+# Raw data directory
+raw_data: /N/scratch/vyendlur/pancreatic_wes_variant_calling/data/raw
+
+# Trimmomatic adapters
+adapters: TruSeq3-PE.fa
+
+# Threads
+threads:
+  fastqc: 4
+  trimmomatic: 4
+  bwa: 8
+  gatk: 4
+```
+
+Save and exit:
+```
+Ctrl+X → Y → Enter
